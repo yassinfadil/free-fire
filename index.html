@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر 𝓲𝓵𝔂𝓪𝓼𝓼𝓽𝓲𝓽𝓪𝓷</title>
+    <!-- ربط ملف الـ CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>متجر 𝓲𝓵𝔂𝓪𝓼𝓼𝓽𝓲𝓽𝓪𝓷 لشحن الجواهر والـ VIP</h1>
+        <p>اشحن حسابك فوراً وبأمان</p>
+    </header>
+
+    <div class="container">
+        <!-- قسم المنتجات -->
+        <main class="products-grid">
+            <!-- منتج 1 -->
+            <div class="product-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3082/3082071.png" alt="جواهر">
+                <h3>100 جوهرة</h3>
+                <div class="price">$1.00</div>
+                <button class="btn-add" onclick="addToCart(1, '100 جوهرة', 1.00)">إضافة للعربة</button>
+            </div>
+
+            <!-- منتج 2 -->
+            <div class="product-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3082/3082071.png" alt="جواهر">
+                <h3>210 جوهرة</h3>
+                <div class="price">$2.00</div>
+                <button class="btn-add" onclick="addToCart(2, '210 جوهرة', 2.00)">إضافة للعربة</button>
+            </div>
+
+            <!-- منتج 3 -->
+            <div class="product-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2991/2991617.png" alt="VIP">
+                <h3>العرض الأسبوعي (VIP)</h3>
+                <div class="price">$2.50</div>
+                <button class="btn-add" onclick="addToCart(3, 'العرض الأسبوعي (VIP)', 2.50)">إضافة للعربة</button>
+            </div>
+
+            <!-- منتج 4 -->
+            <div class="product-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2991/2991617.png" alt="VIP">
+                <h3>العرض الشهري (VIP)</h3>
+                <div class="price">$10.00</div>
+                <button class="btn-add" onclick="addToCart(4, 'العرض الشهري (VIP)', 10.00)">إضافة للعربة</button>
+            </div>
+        </main>
+
+        <!-- قسم عربة التسوق -->
+        <aside class="cart-sidebar">
+            <h2>عربة التسوق</h2>
+            <input type="text" id="player-id" class="user-id-input" placeholder="أدخل ID الحساب في اللعبة" required>
+            
+            <ul id="cart-items" class="cart-items">
+                <p style="color: #aaa; text-align: center;" id="empty-msg">العربة فارغة</p>
+            </ul>
+
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span id="cart-total-value">$0.00</span>
+            </div>
+
+            <div class="checkout-buttons">
+                <button class="btn-whatsapp" onclick="checkoutWhatsApp()">
+                    شراء عبر الواتساب 💬
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ربط ملف الـ JavaScript الخارجي -->
+    <script src="script.js"></script>
+</body>
+</html>
